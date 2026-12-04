@@ -1,0 +1,13 @@
+# UdsmpMobFix
+# Reload with /mobfixcheck reload
+
+# Extra mobs that the "Disable Mob Spawns" toggle should ALSO get rid of, near any player who has it ON.
+# UltimateDonutSmp only handles hostile mobs and phantoms, so passive ones are listed here.
+# Use mob names like GLOW_SQUID, SQUID, BAT, ...
+extra-blocked-mobs:
+  - GLOW_SQUID
+
+# Also remove ones that are already there (in the toggle's spawn radius) instead of only stopping new spawns.
+# Named mobs and leashed mobs are never removed.
+remove-existing: true
+cleanup-interval-seconds: 5
